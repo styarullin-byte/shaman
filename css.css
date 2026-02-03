@@ -1,0 +1,83 @@
+.buttonkor{
+  width: 150x; /* Фиксированная ширина */
+  height: 55px; /* Фиксированная высота */
+  padding: 0px 0px 0px 0px; /* Отступы: 10px сверху/снизу, 20px слева/справа */
+  font-size: 160px; /* Размер текста */
+  border-radius: 15px;
+  border-width: 0px;
+  background-color: #ffffff;
+  margin-left: 750px;
+  right: 0px;
+  
+}
+.round-button {
+  width: 50px; /* Фиксированная ширина */
+  height: 50px; /* Фиксированная высота */
+  font-size: 160px; /* Размер текста */
+  border-radius: 15px;
+
+}
+.pisun {
+  font-family: cursive;
+  margin: 0px;
+  font-size: 30px;
+  color: orange;
+  -webkit-text-stroke: 1px black;
+  font-weight: bold;
+}
+.poisk {
+  margin-left: 570px;
+  width: 300px; 
+  height: 55px;
+  border-radius: 25px;
+  background-color: #007bff
+}
+.buttonlike {
+  position: absolute;
+  top: 12px;
+  right: 70px;
+  background-color: #ffffff;
+  border-width: 0px;
+}
+.round-button2 {
+  width: 45px; /* Фиксированная ширина */
+  height: 45px; /* Фиксированная высота */
+  padding: 0px 0px 0px 0px; /* Отступы: 10px сверху/снизу, 20px слева/справа */
+  font-size: 160px; /* Размер текста */
+  border-radius: 15px;
+  background-color: #ffffff;
+}
+.buttonzak {
+  position: absolute;
+  top: 12px;
+  right: 135px;
+  background-color: #ffffff;
+  border-width: 0px;
+}
+.round-button3 {
+  width: 45px; /* Фиксированная ширина */
+  height: 45px; /* Фиксированная высота */
+  padding: 0px 0px 0px 0px; /* Отступы: 10px сверху/снизу, 20px слева/справа */
+  font-size: 160px; /* Размер текста */
+  border-radius: 15px;
+  background-color: #ffffff;
+}
+input[type="search"] {
+    outline: none; /* Убирает синюю рамку при фокусе */
+    border: 0px solid #ccc; /* Пример своей рамки */
+    padding: 15px;
+	margin-top: 5px;
+	border-radius: 15px;
+	font-size: 13px;
+}
+p {
+scroll-behavior: smooth;}
+.lupa {
+	font-weight: bold;
+	font-family: Arial;
+}
+.chelka {
+  position: fixed;
+  top: 0px;
+  background-color: aquamarine;
+}
