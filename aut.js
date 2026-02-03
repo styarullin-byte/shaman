@@ -5,11 +5,13 @@ var prom=0
 var bonus=summ/10
 var inputValue=0
 var itog = summ-prom+dost
-
+var a=0
+var e=1
 function vivod(){
 skid=summ*1.63-summ
+if (e==1) bonus=itog/10
+if (a==1) prom=(summ+dost)/10
 itog=summ-prom+dost
-bonus=itog/10
 document.querySelector('.por').textContent = `Доставка: ${dost}₽`;
 document.querySelector('.sumka').textContent = `Сумма ${summ*1.63}₽`;
 document.querySelector('.skidka').textContent = `Скидка: ${skid}₽`;
@@ -24,21 +26,25 @@ function updateNameDisplay(newName) {
 }
 document.getElementById("vdost2").onclick = function() {
   updateNameDisplay(350)
+  vivod()
 }
 document.getElementById("vdost").onclick = function() {
     updateNameDisplay(0)
+    vivod()
   }
   document.getElementById("shamankarta").onclick = function() {
-    bonus=summ/10
+    e=1
     vivod()
   }
   document.getElementById("btnsbp").onclick = function() {
     bonus=0
-    document.querySelector('.balls').textContent = `Баллов будет начислено: ${bonus}Ⓢ`;
+    e=0
+    vivod()
   }
   document.getElementById("bnkarta").onclick = function() {
     bonus=0
-    document.querySelector('.balls').textContent = `Баллов будет начислено: ${bonus}Ⓢ`;
+    e=0
+    vivod()
   }
   function saveValue() {
     let myVar = document.getElementById('myInput').value;
@@ -59,7 +65,7 @@ document.getElementById("vdost").onclick = function() {
       if (storedValue=='SHAMAN') {
         document.getElementById("vivpromo").style.color = "green";
         document.getElementById('vivpromo').textContent = 'Промокод успешно применен!';
-        prom=(summ+dost)/10
+        a=1
         vivod()
         document.querySelector('.promka').textContent = `Скидка по промокоду: ${prom}₽`;
       }
