@@ -3,7 +3,7 @@
     margin-left: 300px;
     background: #ffffff;
     width: 800px;
-    height: 1120px;
+    height: 1130px;
     overflow: auto;
     border-radius: 15px;
     padding: 20px;
@@ -261,4 +261,21 @@
   font-size: 18px;
   font-weight:bold ;
   margin-left: 70px;
+}
+.btlk {
+  width: 56px;
+  height: 56px;
+  border: none;
+  background-image: url('lk.png');
+  background-size: cover;
+  background-color: rgb(55, 66, 95, 0);
+  position: relative;
+  bottom: 81px;
+  left: 1470px;
+}
+#savedValueDisplay {
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif ;
+  margin-left: 70px;
+  margin-top: 20px;
 }

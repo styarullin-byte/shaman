@@ -7,23 +7,78 @@ var inputValue=0
 var itog = summ-prom+dost
 var a=0
 var e=1
+var open=1
+localStorage.setItem('a',0)
+localStorage.setItem('sum',itog)
+if (a==1) {
+  document.getElementById("savedValueDisplay").style.color = "green";
+  displayElement.textContent = "Промокод успешно применен!";
+}
+function processOrder() {
+  const paymentMethod = document.querySelector('input[name="sposden"]:checked');
+  if (!paymentMethod) {
+    alert('Выберите способ оплаты!');
+    return;
+  }
+  const filePaths = {
+    'btnsbp': 'sbp.html',
+    'shamankarta': 'like.html',
+    'btnkarta': 'karta.html'
+  };
+  window.location.href = filePaths[paymentMethod.value];
+  vivod()
+}
 function vivod(){
 skid=summ*1.63-summ
-if (e==1) bonus=itog/10
+a=localStorage.getItem('a')
 if (a==1) prom=(summ+dost)/10
+else a=0
 itog=summ-prom+dost
+if (e==1) bonus=itog/10
 document.querySelector('.por').textContent = `Доставка: ${dost}₽`;
 document.querySelector('.sumka').textContent = `Сумма ${summ*1.63}₽`;
 document.querySelector('.skidka').textContent = `Скидка: ${skid}₽`;
 document.querySelector('.promka').textContent = `Скидка по промокоду: ${prom}₽`;
 document.querySelector('.balls').textContent = `Баллов будет начислено: ${bonus}Ⓢ`;
 document.querySelector('.itogo').textContent = `Итого: ${itog}₽`;
+localStorage.setItem('sum',itog)
 }
 vivod()
 function updateNameDisplay(newName) {
     dost = newName;
     vivod()
 }
+
+let savedValue = "";
+const inputElement = document.getElementById('userInput');
+const saveButton = document.getElementById('saveButton');
+const displayElement = document.getElementById('savedValueDisplay');
+function saveInput() {
+    savedValue = inputElement.value;
+    if (savedValue=='SHAMAN'){
+    document.getElementById("savedValueDisplay").style.color = "green";
+    displayElement.textContent = "Промокод успешно применен!";
+    localStorage.setItem('a',1)
+    }
+    else{
+      document.getElementById("savedValueDisplay").style.color = "red";
+      displayElement.textContent = "Промокод не найден";
+      localStorage.setItem('a',0)
+      vivod()
+    }
+    console.log("Значение сохранено:", savedValue);
+    vivod()
+    inputElement.value = "";
+}
+saveButton.addEventListener('click', saveInput);
+inputElement.addEventListener('keypress', function(event) {
+    if (event.key === 'Enter') {
+        event.preventDefault();
+        saveInput();
+    }
+});
+
+
 document.getElementById("vdost2").onclick = function() {
   updateNameDisplay(350)
   vivod()
@@ -34,16 +89,19 @@ document.getElementById("vdost").onclick = function() {
   }
   document.getElementById("shamankarta").onclick = function() {
     e=1
+    open=1
     vivod()
   }
   document.getElementById("btnsbp").onclick = function() {
     bonus=0
     e=0
+    open=0
     vivod()
   }
-  document.getElementById("bnkarta").onclick = function() {
+  document.getElementById("btnkarta").onclick = function() {
     bonus=0
     e=0
+    open=2
     vivod()
   }
   function saveValue() {
@@ -55,22 +113,3 @@ document.getElementById("vdost").onclick = function() {
   const form = document.getElementById('inputForm');
   const resultDisplay = document.getElementById('result');
   
-  form.addEventListener('submit', function(event) {
-      event.preventDefault();
-      const inputElement = document.getElementById('textInput');
-      storedValue = inputElement.value;
-      console.log("Сохранено через форму:", storedValue);
-      form.reset();
-      document.getElementById("vivpromo").classList.add("primenen")
-      if (storedValue=='SHAMAN') {
-        document.getElementById("vivpromo").style.color = "green";
-        document.getElementById('vivpromo').textContent = 'Промокод успешно применен!';
-        a=1
-        vivod()
-        document.querySelector('.promka').textContent = `Скидка по промокоду: ${prom}₽`;
-      }
-      else {
-        document.getElementById("vivpromo").style.color = "red";
-        document.getElementById('vivpromo').textContent = 'Промокод не найден';
-      }
-  });
