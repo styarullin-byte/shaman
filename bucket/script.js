@@ -64,7 +64,7 @@ function updateCartDisplay() {
                 <p>Цена: ${item.price} ₽</p>
                 <p>Количество: ${item.quantity}</p>
                 <p>Сумма: ${itemTotal} ₽</p>
-				<img src="${item.img}" alt="Product image" style="border-radius: 25px;" width=150px; height=200px;>
+				<img src="${item.img}" alt="Product image" style="border-radius: 25px; border: 3px solid black;" width=150px; height=200px;>
 				<div id="linnka"></div>
 				<div id="btnss">
                 <button onclick="removeFromCart(${item.id})"style="border-radius: 25px; border: 0px;">Удалить</button>
