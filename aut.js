@@ -14,7 +14,7 @@ function getSum() {
 }
 var summ = getSum();
 
-var dost = 350;
+var dost = 0;
 var skid = summ * 1.63 - summ
 var prom = 0
 var bonus = summ/10
@@ -52,7 +52,7 @@ function vivod(){
 	itog = summ - prom + dost
 	if (e == 1) bonus = itog / 10
 	document.querySelector('.por').textContent = `Доставка: ${dost}₽`;
-	document.querySelector('.sumka').textContent = `Сумма ${summ*1.63}₽`;
+	document.querySelector('.sumka').textContent = `Сумма ${Math.round(summ*1.63)}₽`;
 	document.querySelector('.skidka').textContent = `Скидка: ${skid}₽`;
 	document.querySelector('.promka').textContent = `Скидка по промокоду: ${prom}₽`;
 	document.querySelector('.balls').textContent = `Баллов будет начислено: ${bonus}Ⓢ`;
