@@ -1,0 +1,195 @@
+.top {
+    position: fixed;
+    height: 45px;
+    width: 2000px;
+    top: 0px;
+    margin-top: 0px;
+    background-color: rgb(55, 66, 95);
+    font-size: 25px;
+    color:#ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding-top: 15px;
+    text-indent: 10px;
+}
+
+#cart{
+	margin-left: 105px;
+    width: 850px; 
+	color: black;
+    border-radius: 25px;
+    background-color: #ffffff;
+    position: relative;
+    bottom: 0px;
+    border: 5px;
+	margin-top: 150px;
+	text-align: center;
+}
+
+#payment{
+	margin-left: 1255px;
+    width: 500px; 
+	color: black;
+    border-radius: 25px;
+    background-color: #ffffff;
+    position: fixed;
+    bottom: 642px;
+    border: 5px;
+	margin-top: 0px;
+	text-align: center;
+	align-content: center;
+}
+
+#dostup{
+	
+	color: #a6a6a6;
+}
+
+.btp{
+	border-radius: 25px;
+	width: 280px;
+	height: 45px;
+	background: #11c44c;
+	color: white;
+	border: white;
+}
+
+#total{
+	text-align: center;
+	margin-left: 100px;
+    width: 300px; 
+	color: black;
+    border-radius: 25px;
+    background-color: #ffffff;
+    position: relative;
+    bottom: 0px;
+    border: 5px;
+	margin-top: 0px;
+}
+
+#linnka{
+	margin-left: 18px;
+    width: 1px; 
+	height: 15px;
+	color: black;
+    border-radius: 25px;
+    background-color: white;
+    position: relative;
+    bottom: 0px;
+    border: 0px;
+}
+
+#linka{
+	margin-left: 0px;
+    width: 500px; 
+	height: 1px;
+	color: black;
+    border-radius: 25px;
+    background-color: #a6a6a6;
+    position: relative;
+    bottom: 0px;
+    border: 0px;
+}
+
+#quantityOfAll{
+	text-align: center;
+	margin-left: 100px;
+    width: 300px; 
+	color: black;
+    border-radius: 25px;
+    background-color: #ffffff;
+    position: relative;
+    bottom: 0px;
+    border: 5px;
+	margin-top: 0px;
+}
+
+
+.poisk {
+    margin-left: 700px;
+    width: 500px; 
+    height: 40px;
+    border-radius: 25px;
+    background-color: #0154ad;
+    position: relative;
+    bottom: 34px;
+    border: 5px;
+}
+input[type="search"] {
+      outline: none;
+      border: 0px solid #ccc;
+      padding: 15px;
+      border-radius: 15px;
+      font-size: 13px;
+      width: 342px;
+      height: 35px;
+      margin-left: 20px;
+      position: relative;
+      bottom: 2px;
+}
+
+.btk {
+    width: 55px;
+    height: 55px;
+    border: none;
+    background-image: url('7.png');
+    background-size: cover;
+    background-color: rgb(55, 66, 95, 0);
+    position: relative;
+    bottom: 81px;
+    left: 1850px;
+  }
+.btz {
+    width: 55px;
+    height: 55px;
+    border: none;
+    background-image: url('6.png');
+    background-size: cover;
+    background-color: rgb(55, 66, 95, 0);
+    position: relative;
+    bottom: 81px;
+    left: 1725px;
+}
+.btl {
+    width: 55px;
+    height: 55px;
+    border: none;
+    background-image: url('8.png');
+    background-size: cover;
+    background-color: rgb(55, 66, 95, 0);
+    position: relative;
+    bottom: 81px;
+    left: 1600px;
+}
+.btv {
+    width: 55px;
+    height: 55px;
+    border: none;
+    background-image: url('golos.png');
+    background-size: cover;
+    background-color: rgb(55, 66, 95, 0);
+    position: relative;
+    bottom: 81px;
+    left: 1475px;
+}
+.btns {
+    display: flex;
+    position: relative;
+    right: 10px;
+}
+body {
+    margin-left: 0px;
+    width: 50px; 
+    height: 40px;
+    border-radius: 25px;
+    background-color: rgb(162, 233, 255);
+    position: relative;
+    bottom: 74px;
+    border: 5px;
+}
+
+svg {
+	
+	margin-top: -50px;
+	
+}
