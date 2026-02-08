@@ -92,7 +92,6 @@ function addCartEventListeners() {
                 img: this.dataset.img, 
                 quantity: 1
             };
-            
             addToCart(product);
         });
     });

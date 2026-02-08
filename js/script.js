@@ -13,14 +13,14 @@ function addToCart(product) {
     const existingItem = cart.find(item => item.id === product.id);
     
     if (existingItem) {
-        existingItem.quantity += (product.quantity || 1);
+        existingItem.quantity += 1;
     } else {
         cart.push({
             id: product.id,
             name: product.name,
             price: product.price,
             img: product.img || '',
-            quantity: product.quantity || 1
+            quantity: 1
         });
     }
     
