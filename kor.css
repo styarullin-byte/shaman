@@ -133,7 +133,7 @@
     border-width: 3px;
 }
 .sposob1 span{
-    background-image:url(sbp.jpg);
+    background-image:url(src/sbp.jpg);
     background-size: cover;
     border-radius: 15px;
 }
@@ -148,7 +148,7 @@
     bottom: 71.5px;
 }
 .sposob3 span{
-    background-image:url(img_card.svg);
+    background-image:url(src/img_card.svg);
     background-size: cover;
     border-radius: 15px;
 }
@@ -199,7 +199,7 @@
   width: 56px;
   height: 56px;
   border: none;
-  background-image: url('lk.png');
+  background-image: url('src/lk.png');
   background-size: cover;
   background-color: rgb(55, 66, 95, 0);
   position: relative;
