@@ -63,82 +63,15 @@
 .sposobopl {
     margin-left: 20px;
 }
-  .poisk {
-    margin-left: 700px;
-    width: 500px; 
-    height: 40px;
-    border-radius: 25px;
-    background-color: #0154ad;
-    position: relative;
-    bottom: 34px;
-    border: 5px;
-  }
-  input[type="search"] {
-      outline: none; /* Убирает синюю рамку при фокусе */
-      border: 0px solid #ccc; /* Пример своей рамки */
-      padding: 15px;
-      border-radius: 15px;
-      font-size: 13px;
-      width: 342px;
-      height: 35px;
-      margin-left: 20px;
-      position: relative;
-      bottom: 2px;
-  }
-  .lupa {
-    font-size: 25px;
-    margin-left: 10px;
-    margin-top: 100px;
-    font-family: Arial;
-    font-weight: bold;
-  }
-  .btk {
-    width: 55px;
-    height: 55px;
-    border: none;
-    background-image: url('7.png');
-    background-size: cover;
-    background-color: rgb(55, 66, 95, 0);
-    position: relative;
-    bottom: 81px;
-    left: 1850px;
-  }
-  .btz {
-    width: 55px;
-    height: 55px;
-    border: none;
-    background-image: url('6.png');
-    background-size: cover;
-    background-color: rgb(55, 66, 95, 0);
-    position: relative;
-    bottom: 81px;
-    left: 1725px;
-  }
-  .btns {
-    display: flex;
-    position: relative;
-    right: 10px;
-  }
-  .btl {
-    width: 56px;
-    height: 56px;
-    border: none;
-    background-image: url('8.png');
-    background-size: cover;
-    background-color: rgb(55, 66, 95, 0);
-    position: relative;
-    bottom: 81px;
-    left: 1595px;
-  }
-  .button-checkbox:hover, .button-checkbox2:hover{
+.button-checkbox:hover, .button-checkbox2:hover{
     border-color: #165eac;
     border-width: 4px;
-  }
-  .button-checkbox input, .button-checkbox2 input {
+}
+.button-checkbox input, .button-checkbox2 input {
     display: none; 
-  }
+}
   
-  .button-checkbox span {
+.button-checkbox span {
     display: inline-block;
     padding: 11px 15px;
     background-color: #f0f0f0;
@@ -155,42 +88,42 @@
     font-family: Arial;
     justify-content: center;
 
-  }
+}
   
-  .button-checkbox input:checked + span, .button-checkbox2 input:checked + span {
-    background-color: #165eac;
-    border-color: #165eac;
-    border-width: 3px;
-    color:#ffffff
-  }
+.button-checkbox input:checked + span, .button-checkbox2 input:checked + span {
+  background-color: #165eac;
+  border-color: #165eac;
+  border-width: 3px;
+  color:#ffffff
+}
 
-  .button-checkbox2 span {
-    display: inline-block;
-    padding: 11px 15px;
-    background-color: #f0f0f0;
-    border: 2px solid #000000;
-    cursor: pointer;
-    margin-left: 40px;
-    margin-top: 0px;
-    border-radius: 25px;
-    width: 180px;
-    height: 25px;
-    text-align: center;
-    align-items: center;
-    font-size: 18px;
-    font-family: Arial;
-    justify-content: center;
-  }
-  .sposob1 span, .sposob2 span, .sposob3 span{
-    display: inline-block;
-    padding: 11px 15px;
-    background-color: #f0f0f0;
-    border: 2px solid #000000;
-    cursor: pointer;
-    width: 198px;
-    height: 120px;
-    border-width: 2px;
-    margin-right: 10px;
+.button-checkbox2 span {
+  display: inline-block;
+  padding: 11px 15px;
+  background-color: #f0f0f0;
+  border: 2px solid #000000;
+  cursor: pointer;
+  margin-left: 40px;
+  margin-top: 0px;
+  border-radius: 25px;
+  width: 180px;
+  height: 25px;
+  text-align: center;
+  align-items: center;
+  font-size: 18px;
+  font-family: Arial;
+  justify-content: center;
+}
+.sposob1 span, .sposob2 span, .sposob3 span{
+  display: inline-block;
+  padding: 11px 15px;
+  background-color: #f0f0f0;
+  border: 2px solid #000000;
+  cursor: pointer;
+  width: 198px;
+  height: 120px;
+  border-width: 2px;
+  margin-right: 10px;
 }
 .sposob1 input, .sposob2 input, .sposob3 input{
     display: none;
@@ -292,4 +225,10 @@
 .golos:active{
   transform: translateY(2px);
   background-color: rgb(40, 48, 70);
+}
+body {
+    margin: 0;
+    padding-top: 60px; 
+    background-color: rgb(162, 233, 255); 
+    overflow-y: auto;  	
 }

@@ -1,61 +1,40 @@
 <!DOCTYPE html>
-
-<link rel="stylesheet" href="css/styles.css">
 <html>
-	<style>
-		* {
-		font-family: arial;
-		}
-	</style>
-
 	<head>
-		
+		<title>Корзина</title>
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="css/styles.css">
 	</head>
-	<title>Корзина</title>
-
 	<body>
-			<div class="cart-item">
-				<div id="cart"></div>
-			</div>
-			<div id="payment">
-				<div id="linnka"></div>
-				<form action="payment.html">
-					<button class="btp" style="font-weight: bold; font-size: 20px;">Перейти к оформлению</button>
-				</form>
-				<div id="linnka"></div>
-				<text id="dostup">Доступные способы доставки выбираются при оформлении заказа</text>
-				<div id="linnka"></div>
-				<div id="linka"></div>
-				<div id="linnka"></div>
-				<p id="quantityOfAll"></p>
-				<p id="skidka"></p>
-				<p id="total"></p>
-			</div>
+		<div id="top_content"> </div>
+		<script>
+			fetch('top.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('top_content').innerHTML = data;
+            })
+            .catch(error => console.error('Error loading top.html:', error));
+    	</script>
+
+		<div class="cart-item">
+			<div id="cart"></div>
+		</div>
+
+		<div id="payment">
+			<div id="linnka"></div>
+			<form action="oformlenie.html">
+				<button class="btp" style="font-weight: bold; font-size: 20px;">Перейти к оформлению</button>
+			</form>
+			<div id="linnka"></div>
+			<text id="dostup">Доступные способы доставки выбираются при оформлении заказа</text>
+			<div id="linnka"></div>
+			<div id="linka"></div>
+			<div id="linnka"></div>
+			<p id="quantityOfAll"></p>
+			<p id="skidka"></p>
+			<p id="total"></p>
+		</div>
+
+		<script src="js/script.js" defer></script>
 	</body>
-
-	<div class="top">
-			
-			SHAMAN MARKET
-			<form class="poisk">
-			<div>
-				<label for="poesk" class="lupa">🔎Поиск</label>
-				<input type="search" id="poesk" name="poesk" placeholder="найдется все!" required>
-			</div>
-			</form>
-			<div class="btns">
-			<form action="korzina.html">
-				<button class="btk" ></button>
-			</form>
-			<form action="zakazi.html">
-				<button class="btz"></button>
-			</form>
-			<form action="like.html">
-				<button class="btl"></button>
-			</form>
-			<form>
-				<button class="btv" ></button>
-			</form>
-			<script src="js/script.js" defer></script>
-	</div>
-
 </html>
