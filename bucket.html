@@ -26,7 +26,17 @@
 			<p id="skidka"></p>
 			<p id="total"></p>
 		</div>
-
+        
+		<button class="btv" onclick="music()" id="button_v">
+            <img src="src/golos.png">
+        </button>
+		<script>
+			var audio= new Audio('sounds/voice_9.wav');
+			var btv=document.getElementById('button_v');
+			function music() { //Миша это кпопка со звуком
+				audio.play();
+			}
+		</script>
 		<script src="js/script.js" defer></script>
 		<script>
 			fetch('top.html')

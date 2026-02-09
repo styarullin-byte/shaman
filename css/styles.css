@@ -99,3 +99,11 @@ body {
 svg {
 	margin-top: -50px;
 }
+.btv {
+    position: absolute;
+    top: 10%;
+	width:70px;
+	height:70px;
+	border-radius: 20px;
+	background-color: rgb(55, 66, 95);
+} 

@@ -7,10 +7,34 @@
 </head>
 <body style="background-color: rgb(162, 233, 255); margin: 0px;">
 	<div id="top_content"> </div>
-    <button class="golos">
+    <button class="btv" onclick="music()" id="button_v">
         <img src="src/volume.png" alt="Иконка" style="pointer-events: none; z-index: 1;">
     </button>
-   <div class="obj">
+	<script>
+	var audio= new Audio('sounds/voice_10.wav');
+	var btv=document.getElementById('button_v');
+	var a = 0;
+	function music() { 
+		if (a == 0) {
+			var audio = new Audio('sounds/voice_11.wav');
+			audio.play();
+			a = 1;
+		} else if (a===1) {
+			audio = new Audio('sounds/voice_12.wav');
+			audio.play();
+			a=2;
+		} else if (a == 2) {
+			audio = new Audio('sounds/voice_13.wav');
+			audio.play();
+			a=3;
+		} else {
+			audio = new Audio('sounds/voice_10.wav');
+			audio.play();
+			a=0;
+		}
+	}
+	</script>
+    <div class="obj">
         <div class="block">
             <h3 class="dost">1.Выбор доставки</h3>
             <label class="button-checkbox">
