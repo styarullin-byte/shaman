@@ -15,7 +15,11 @@
         <input type="password" class="cvv" placeholder="CVC/CVV" maxlength="3">
     </div>
     <p class="ne">Это обучающий сайт. Не вводите настоящие данные карты!</p>
-
+    <a href="index.html">
+        <script>function pirna(){
+            alert('Поздравляю! Вы прошли обучение!')}</script>
+        <button onclick="pirna()" class="ending">Оплатить</button>
+    </a>
     <script>
         function formatCardNumber(input) {
     let value = input.value.replace(/\D/g, ''); 
