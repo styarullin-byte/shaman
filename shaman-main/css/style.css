@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    padding-top: 60px; 
+    background-color: #add8e6; 
+    overflow-y: auto;  	
+}
+
+
+.vkusno {
+	background-color: rgb(0,0,0,0);
+	border: none;
+	font-weight: bold;
+	color: #ffff;
+	font-size: 20px;
+	text-decoration: underline;
+}
+.clopi {
+	background-color: rgb(0,0,0,0);
+	border: none;
+	font-weight: bold;
+	color: #ffff;
+	font-size: 20px;
+	text-decoration: underline;
+}
+.electro {
+	background-color: rgb(0,0,0,0);
+	border: none;
+	font-weight: bold;
+	color: #ffff;
+	font-size: 20px;
+	text-decoration: underline;
+}
+
+.categorii { 
+	margin-bottom: 15px;
+	padding-left: 480px;
+ }
+ 
+.categorii button { 
+ margin: 5px;
+ padding: 15px 25px;
+ border-radius: 20px;
+ margin-left:100px;
+ cursor: pointer; 
+ }
+ 
+
+#zonatovarov {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.product-card {																								
+    background-color:rgb(55, 66, 95);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 100%;
+    max-width: 200px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.product-card button {
+    width: 250px;
+    padding: 0px;
+    background-color:#0154ad;
+    cursor: pointer;
+    font-size: 14px;
+	border-radius:10px;
+}
+
+.loading {								
+	text-align: center;
+	padding: 40px;
+	color:#ffffff;
+}
+#cart {
+	z-index: 1;
+}
+.cart-item {
+	z-index: 1;
+}
