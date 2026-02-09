@@ -207,9 +207,18 @@ body {
   transform: translateY(2px);
   background-color: rgb(40, 48, 70);
 }
-body {
-    margin: 0;
-    padding-top: 60px; 
-    background-color: rgb(162, 233, 255); 
-    overflow-y: auto;  	
+.nazadik {
+    margin-left: 751px;
+    background-color: #165eac;
+    border: none;
+    color: #ffffff;
+    border-radius: 45px;
+    width: 400px;
+    height: 60px;
+    border-style: solid;
+    font-size: 20px;
+    cursor: pointer;
+}
+.nazadik:hover {
+    background-color: #124e8f;
 }
