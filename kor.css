@@ -1,3 +1,9 @@
+body {
+    margin: 0;
+    padding-top: 60px; 
+    background-color: rgb(162, 233, 255); 
+    overflow-y: auto;  	
+}
 .block {
     margin-top: 5px;
     margin-left: 300px;
@@ -45,20 +51,6 @@
     font-size: 32px; 
     font-family:Arial, Helvetica, sans-serif; 
     margin-left: 60px;
-}
-.top {
-    position: fixed;
-    height: 45px;
-    width: 2000px;
-    top: 0px;
-    margin-top: 0px;
-    background-color: rgb(55, 66, 95);
-    font-size: 25px;
-    color:#ffffff;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: bold;
-    padding-top: 15px;
-    text-indent: 10px;
 }
 .sposobopl {
     margin-left: 20px;
@@ -194,17 +186,6 @@
   font-size: 18px;
   font-weight:bold ;
   margin-left: 70px;
-}
-.btlk {
-  width: 56px;
-  height: 56px;
-  border: none;
-  background-image: url('src/lk.png');
-  background-size: cover;
-  background-color: rgb(55, 66, 95, 0);
-  position: relative;
-  bottom: 81px;
-  left: 1470px;
 }
 #savedValueDisplay {
   font-size: 20px;

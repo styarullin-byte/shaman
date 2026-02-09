@@ -6,33 +6,11 @@
 <title>SHAMAN MARKET - интернет магазин</title>
 </head>
 <body style="background-color: rgb(162, 233, 255); margin: 0px;">
+	<div id="top_content"> </div>
     <button class="golos">
-        <img src="volume.png" alt="Иконка" style="pointer-events: none; z-index: 1;">
+        <img src="src/volume.png" alt="Иконка" style="pointer-events: none; z-index: 1;">
     </button>
-    <div class="top">
-        SHAMAN MARKET
-        <form class="poisk">
-        <div>
-            <label for="poesk" class="lupa">🔎Поиск</label>
-            <input type="search" id="poesk" name="poesk" placeholder="найдется все!" required>
-        </div>
-        </form>
-        <div class="btns">
-        <form action="korzina.html">
-        <button class="btk"></button>
-        </form>
-        <form action="zakazi.html">
-        <button class="btz"></button>
-        </form>
-        <form action="like.html">
-            <button class="btl"></button>
-        </form>
-        <form action="login.html">
-            <button class="btlk"></button>
-            </form>
-        </div>
-    </div>
-    <div class="obj">
+   <div class="obj">
         <div class="block">
             <h3 class="dost">1.Выбор доставки</h3>
             <label class="button-checkbox">
@@ -60,8 +38,6 @@
                 </label> 
             </div>
             <h3 class="dost">3.Промокод(если есть)</h3>
-            <!DOCTYPE html>
-<html>
     <div>
         <input class="promik" type="text" id="userInput" placeholder="Введите промокод">
         <button id="saveButton" class="submit">Сохранить</button>
@@ -83,6 +59,14 @@
             <button class="oplatit" id="oplatit" onclick="processOrder()">Оплатить</button>
         </div>
     </div>
+<script>
+	fetch('top.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('top_content').innerHTML = data;
+    })
+    .catch(error => console.error('Error loading top.html:', error));
+</script>
 <script src="aut.js"></script>
 </body>
 </html>
