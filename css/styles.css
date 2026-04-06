@@ -93,8 +93,12 @@
 body {
     margin: 0;
     padding-top: 60px; 
-    background-color: rgb(162, 233, 255);
-    overflow-y: auto;  	
+    background-image: url(backg.jpg) ;
+    overflow-y: auto;  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 svg {
 	margin-top: -50px;
